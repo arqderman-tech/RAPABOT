@@ -1,11 +1,11 @@
 {
-  "variacion_dia": -2.49,
+  "variacion_dia": -2.32,
   "variacion_mes": 12.2,
-  "total_productos": 168,
+  "total_productos": 170,
   "categorias": {
     "Navidad": {
-      "total": 41,
-      "variacion_dia": 0.0
+      "total": 43,
+      "variacion_dia": 0.71
     },
     "Colección Fiestas": {
       "total": 3,
@@ -60,5 +60,5 @@
       "variacion_dia": 0.0
     }
   },
-  "fecha_actualizacion": "2026-11-29"
+  "fecha_actualizacion": "2026-12-01"
 }

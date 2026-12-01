@@ -1,5 +1,11 @@
 [
   {
+    "nombre": "Budin Navideño",
+    "categoria": "Navidad",
+    "diff_pct": 29.03,
+    "precio_hoy": 20000.0
+  },
+  {
     "nombre": "Gift Card Online",
     "categoria": "Gift Cards",
     "diff_pct": -25.0,
