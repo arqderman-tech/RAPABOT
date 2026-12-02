@@ -6,6 +6,30 @@
     "precio_hoy": 20000.0
   },
   {
+    "nombre": "Turrón de Avellanas bañado chocolate amargo",
+    "categoria": "Navidad",
+    "diff_pct": -5.88,
+    "precio_hoy": 8000.0
+  },
+  {
+    "nombre": "Turrón de Pistacho, naranja y damascos",
+    "categoria": "Navidad",
+    "diff_pct": -6.67,
+    "precio_hoy": 7000.0
+  },
+  {
+    "nombre": "Turrón de Nuez y Damascos",
+    "categoria": "Navidad",
+    "diff_pct": -6.67,
+    "precio_hoy": 7000.0
+  },
+  {
+    "nombre": "Turrón de Maní",
+    "categoria": "Navidad",
+    "diff_pct": -7.69,
+    "precio_hoy": 6000.0
+  },
+  {
     "nombre": "Gift Card Online",
     "categoria": "Gift Cards",
     "diff_pct": -25.0,
