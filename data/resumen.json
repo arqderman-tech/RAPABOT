@@ -1,11 +1,11 @@
 {
-  "variacion_dia": -1.87,
+  "variacion_dia": -1.11,
   "variacion_mes": 16.43,
-  "total_productos": 171,
+  "total_productos": 172,
   "categorias": {
     "Navidad": {
       "total": 44,
-      "variacion_dia": -0.63
+      "variacion_dia": 0.0
     },
     "Colección Fiestas": {
       "total": 3,
@@ -58,7 +58,11 @@
     "Para el Té": {
       "total": 12,
       "variacion_dia": 0.0
+    },
+    "Bolsas": {
+      "total": 1,
+      "variacion_dia": null
     }
   },
-  "fecha_actualizacion": "2026-12-02"
+  "fecha_actualizacion": "2026-12-03"
 }
