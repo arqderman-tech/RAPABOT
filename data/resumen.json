@@ -1,6 +1,6 @@
 {
-  "variacion_dia": -1.1,
-  "variacion_mes": 16.43,
+  "variacion_dia": -4.65,
+  "variacion_mes": -2.59,
   "total_productos": 180,
   "categorias": {
     "Navidad": {
@@ -13,7 +13,7 @@
     },
     "Gift Cards": {
       "total": 16,
-      "variacion_dia": -52.34
+      "variacion_dia": -44.4
     },
     "Helados": {
       "total": 6,
@@ -64,5 +64,5 @@
       "variacion_dia": 0.0
     }
   },
-  "fecha_actualizacion": "2026-12-04"
+  "fecha_actualizacion": "2026-12-05"
 }
