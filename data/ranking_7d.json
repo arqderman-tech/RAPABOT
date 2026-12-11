@@ -1,44 +1,86 @@
 [
   {
-    "nombre": "Gift Card Online",
+    "nombre": "Gift Card Navideña",
     "categoria": "Gift Cards",
-    "diff_pct": 60.0,
-    "precio_hoy": 80000.0
-  },
-  {
-    "nombre": "Gift Card Online",
-    "categoria": "Gift Cards",
-    "diff_pct": 20.0,
+    "diff_pct": -25.0,
     "precio_hoy": 60000.0
   },
   {
     "nombre": "Gift Card Online",
     "categoria": "Gift Cards",
-    "diff_pct": -20.0,
+    "diff_pct": -25.0,
+    "precio_hoy": 60000.0
+  },
+  {
+    "nombre": "Gift Card Online",
+    "categoria": "Gift Cards",
+    "diff_pct": -37.5,
+    "precio_hoy": 50000.0
+  },
+  {
+    "nombre": "Gift Card Navideña",
+    "categoria": "Gift Cards",
+    "diff_pct": -37.5,
+    "precio_hoy": 50000.0
+  },
+  {
+    "nombre": "Gift Card Navideña",
+    "categoria": "Gift Cards",
+    "diff_pct": -50.0,
     "precio_hoy": 40000.0
   },
   {
     "nombre": "Gift Card Online",
     "categoria": "Gift Cards",
-    "diff_pct": -40.0,
+    "diff_pct": -50.0,
+    "precio_hoy": 40000.0
+  },
+  {
+    "nombre": "Gift Card Navideña",
+    "categoria": "Gift Cards",
+    "diff_pct": -62.5,
     "precio_hoy": 30000.0
   },
   {
     "nombre": "Gift Card Online",
     "categoria": "Gift Cards",
-    "diff_pct": -60.0,
-    "precio_hoy": 20000.0
+    "diff_pct": -62.5,
+    "precio_hoy": 30000.0
   },
   {
     "nombre": "Gift Card Online",
     "categoria": "Gift Cards",
-    "diff_pct": -70.0,
+    "diff_pct": -75.0,
+    "precio_hoy": 20000.0
+  },
+  {
+    "nombre": "Gift Card Navideña",
+    "categoria": "Gift Cards",
+    "diff_pct": -75.0,
+    "precio_hoy": 20000.0
+  },
+  {
+    "nombre": "Gift Card Navideña",
+    "categoria": "Gift Cards",
+    "diff_pct": -81.25,
     "precio_hoy": 15000.0
   },
   {
     "nombre": "Gift Card Online",
     "categoria": "Gift Cards",
-    "diff_pct": -80.0,
+    "diff_pct": -81.25,
+    "precio_hoy": 15000.0
+  },
+  {
+    "nombre": "Gift Card Online",
+    "categoria": "Gift Cards",
+    "diff_pct": -87.5,
+    "precio_hoy": 10000.0
+  },
+  {
+    "nombre": "Gift Card Navideña",
+    "categoria": "Gift Cards",
+    "diff_pct": -87.5,
     "precio_hoy": 10000.0
   }
 ]
