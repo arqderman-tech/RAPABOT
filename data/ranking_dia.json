@@ -1,5 +1,11 @@
 [
   {
+    "nombre": "Caja Galletitas De Navidad",
+    "categoria": "Navidad",
+    "diff_pct": 57.58,
+    "precio_hoy": 26000.0
+  },
+  {
     "nombre": "Gift Card Navideña",
     "categoria": "Gift Cards",
     "diff_pct": -25.0,

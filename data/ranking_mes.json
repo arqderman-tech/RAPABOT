@@ -1,33 +1,9 @@
 [
   {
-    "nombre": "Gift Card Online",
-    "categoria": "Gift Cards",
-    "diff_pct": 300.0,
-    "precio_hoy": 80000.0
-  },
-  {
-    "nombre": "Gift Card Online",
-    "categoria": "Gift Cards",
-    "diff_pct": 200.0,
-    "precio_hoy": 60000.0
-  },
-  {
-    "nombre": "Gift Card Online",
-    "categoria": "Gift Cards",
-    "diff_pct": 150.0,
-    "precio_hoy": 50000.0
-  },
-  {
-    "nombre": "Gift Card Online",
-    "categoria": "Gift Cards",
-    "diff_pct": 100.0,
-    "precio_hoy": 40000.0
-  },
-  {
-    "nombre": "Gift Card Online",
-    "categoria": "Gift Cards",
-    "diff_pct": 50.0,
-    "precio_hoy": 30000.0
+    "nombre": "Caja Galletitas De Navidad",
+    "categoria": "Navidad",
+    "diff_pct": 57.58,
+    "precio_hoy": 26000.0
   },
   {
     "nombre": "Panettone Pistachos 720 grs.",
@@ -48,12 +24,6 @@
     "precio_hoy": 8000.0
   },
   {
-    "nombre": "Tejas leche",
-    "categoria": "Chocolates",
-    "diff_pct": 9.09,
-    "precio_hoy": 6000.0
-  },
-  {
     "nombre": "Pan Dulce Sin Gluten 700 gr",
     "categoria": "Navidad",
     "diff_pct": 1.52,
@@ -66,19 +36,13 @@
     "precio_hoy": 8000.0
   },
   {
-    "nombre": "Napolitanos Menta",
-    "categoria": "Chocolates",
-    "diff_pct": -6.25,
-    "precio_hoy": 7500.0
-  },
-  {
-    "nombre": "Turrón de Nuez y Damascos",
+    "nombre": "Turrón de Pistacho, naranja y damascos",
     "categoria": "Navidad",
     "diff_pct": -6.67,
     "precio_hoy": 7000.0
   },
   {
-    "nombre": "Turrón de Pistacho, naranja y damascos",
+    "nombre": "Turrón de Nuez y Damascos",
     "categoria": "Navidad",
     "diff_pct": -6.67,
     "precio_hoy": 7000.0
@@ -93,12 +57,42 @@
     "nombre": "Gift Card Online",
     "categoria": "Gift Cards",
     "diff_pct": -25.0,
-    "precio_hoy": 15000.0
+    "precio_hoy": 60000.0
+  },
+  {
+    "nombre": "Gift Card Online",
+    "categoria": "Gift Cards",
+    "diff_pct": -37.5,
+    "precio_hoy": 50000.0
   },
   {
     "nombre": "Gift Card Online",
     "categoria": "Gift Cards",
     "diff_pct": -50.0,
+    "precio_hoy": 40000.0
+  },
+  {
+    "nombre": "Gift Card Online",
+    "categoria": "Gift Cards",
+    "diff_pct": -62.5,
+    "precio_hoy": 30000.0
+  },
+  {
+    "nombre": "Gift Card Online",
+    "categoria": "Gift Cards",
+    "diff_pct": -75.0,
+    "precio_hoy": 20000.0
+  },
+  {
+    "nombre": "Gift Card Online",
+    "categoria": "Gift Cards",
+    "diff_pct": -81.25,
+    "precio_hoy": 15000.0
+  },
+  {
+    "nombre": "Gift Card Online",
+    "categoria": "Gift Cards",
+    "diff_pct": -87.5,
     "precio_hoy": 10000.0
   }
 ]
