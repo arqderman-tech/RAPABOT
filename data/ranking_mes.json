@@ -6,6 +6,12 @@
     "precio_hoy": 26000.0
   },
   {
+    "nombre": "Mini Pan Dulce 250 grs.",
+    "categoria": "Navidad",
+    "diff_pct": 18.52,
+    "precio_hoy": 16000.0
+  },
+  {
     "nombre": "Panettone Pistachos 720 grs.",
     "categoria": "Navidad",
     "diff_pct": 16.0,
@@ -18,10 +24,10 @@
     "precio_hoy": 34000.0
   },
   {
-    "nombre": "Barrita marroc 100 grs",
-    "categoria": "Línea Marroc & Nuicciolato",
-    "diff_pct": 9.59,
-    "precio_hoy": 8000.0
+    "nombre": "Pan Dulce Chocolate 700 grs.",
+    "categoria": "Navidad",
+    "diff_pct": 9.84,
+    "precio_hoy": 33500.0
   },
   {
     "nombre": "Pan Dulce Sin Gluten 700 gr",
