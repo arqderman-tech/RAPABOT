@@ -6,6 +6,12 @@
     "precio_hoy": 26000.0
   },
   {
+    "nombre": "Budin Navideño",
+    "categoria": "Navidad",
+    "diff_pct": 29.03,
+    "precio_hoy": 20000.0
+  },
+  {
     "nombre": "Turrón de Avellanas bañado chocolate amargo",
     "categoria": "Navidad",
     "diff_pct": -5.88,
