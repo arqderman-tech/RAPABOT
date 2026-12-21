@@ -1,7 +1,7 @@
 {
-  "variacion_dia": -4.63,
-  "variacion_mes": -2.2,
-  "total_productos": 181,
+  "variacion_dia": -7.1,
+  "variacion_mes": -3.55,
+  "total_productos": 118,
   "categorias": {
     "Navidad": {
       "total": 45,
@@ -27,31 +27,7 @@
       "total": 10,
       "variacion_dia": 0.0
     },
-    "Chocolates": {
-      "total": 25,
-      "variacion_dia": 0.0
-    },
-    "Alfajores": {
-      "total": 8,
-      "variacion_dia": 0.0
-    },
-    "Línea Pistacho & Dubái": {
-      "total": 5,
-      "variacion_dia": 0.0
-    },
-    "Línea Marroc & Nuicciolato": {
-      "total": 9,
-      "variacion_dia": 0.0
-    },
-    "Línea Milhojas & Praliné": {
-      "total": 2,
-      "variacion_dia": 0.0
-    },
     "Regalos": {
-      "total": 14,
-      "variacion_dia": 0.0
-    },
-    "Para los Peques": {
       "total": 14,
       "variacion_dia": 0.0
     },
@@ -64,5 +40,5 @@
       "variacion_dia": 0.0
     }
   },
-  "fecha_actualizacion": "2026-12-20"
+  "fecha_actualizacion": "2026-12-21"
 }
