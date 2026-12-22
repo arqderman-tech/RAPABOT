@@ -1,11 +1,11 @@
 {
-  "variacion_dia": -7.1,
-  "variacion_mes": -3.55,
-  "total_productos": 118,
+  "variacion_dia": 26.35,
+  "variacion_mes": -3.43,
+  "total_productos": 131,
   "categorias": {
     "Navidad": {
       "total": 45,
-      "variacion_dia": 0.0
+      "variacion_dia": -0.71
     },
     "Colección Fiestas": {
       "total": 3,
@@ -27,6 +27,14 @@
       "total": 10,
       "variacion_dia": 0.0
     },
+    "Alfajores": {
+      "total": 8,
+      "variacion_dia": 0.0
+    },
+    "Línea Pistacho & Dubái": {
+      "total": 5,
+      "variacion_dia": 0.0
+    },
     "Regalos": {
       "total": 14,
       "variacion_dia": 0.0
@@ -40,5 +48,5 @@
       "variacion_dia": 0.0
     }
   },
-  "fecha_actualizacion": "2026-12-21"
+  "fecha_actualizacion": "2026-12-22"
 }

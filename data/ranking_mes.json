@@ -36,6 +36,18 @@
     "precio_hoy": 6000.0
   },
   {
+    "nombre": "Mini Pan Dulce 250 grs.",
+    "categoria": "Navidad",
+    "diff_pct": -12.5,
+    "precio_hoy": 14000.0
+  },
+  {
+    "nombre": "Panettone Pistachos 720 grs.",
+    "categoria": "Navidad",
+    "diff_pct": -19.54,
+    "precio_hoy": 35000.0
+  },
+  {
     "nombre": "Gift Card Online",
     "categoria": "Gift Cards",
     "diff_pct": -25.0,
