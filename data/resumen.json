@@ -1,10 +1,10 @@
 {
-  "variacion_dia": 78.1,
-  "variacion_mes": -2.2,
-  "total_productos": 137,
+  "variacion_dia": 78.43,
+  "variacion_mes": -1.82,
+  "total_productos": 138,
   "categorias": {
     "Navidad": {
-      "total": 45,
+      "total": 46,
       "variacion_dia": 0.0
     },
     "Colección Fiestas": {
@@ -17,7 +17,7 @@
     },
     "Helados": {
       "total": 6,
-      "variacion_dia": 0.0
+      "variacion_dia": 2.62
     },
     "Franuí": {
       "total": 11,
@@ -25,7 +25,7 @@
     },
     "Rapa-Dúos": {
       "total": 10,
-      "variacion_dia": 0.0
+      "variacion_dia": 2.98
     },
     "Alfajores": {
       "total": 8,
@@ -48,5 +48,5 @@
       "variacion_dia": 0.0
     }
   },
-  "fecha_actualizacion": "2026-12-29"
+  "fecha_actualizacion": "2026-12-30"
 }

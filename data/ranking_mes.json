@@ -30,19 +30,97 @@
     "precio_hoy": 90000.0
   },
   {
+    "nombre": "1 kg de Helado",
+    "categoria": "Helados",
+    "diff_pct": 6.25,
+    "precio_hoy": 34000.0
+  },
+  {
+    "nombre": "1/2 kg de Helado",
+    "categoria": "Helados",
+    "diff_pct": 5.13,
+    "precio_hoy": 20500.0
+  },
+  {
+    "nombre": "1/4 kg de Helado",
+    "categoria": "Helados",
+    "diff_pct": 4.35,
+    "precio_hoy": 12000.0
+  },
+  {
+    "nombre": "Pote FRANUÍ FREE + 1/2 kg de Helado",
+    "categoria": "Rapa-Dúos",
+    "diff_pct": 3.57,
+    "precio_hoy": 29000.0
+  },
+  {
+    "nombre": "Pote FRANUÍ PINK + 1/2 kg de Helado",
+    "categoria": "Rapa-Dúos",
+    "diff_pct": 3.57,
+    "precio_hoy": 29000.0
+  },
+  {
+    "nombre": "Pote FRANUÍ AMARGO + 1/2 kg de helado",
+    "categoria": "Rapa-Dúos",
+    "diff_pct": 3.57,
+    "precio_hoy": 29000.0
+  },
+  {
+    "nombre": "Pote FRANUÍ LECHE + 1/2 kg de Helado",
+    "categoria": "Rapa-Dúos",
+    "diff_pct": 3.57,
+    "precio_hoy": 29000.0
+  },
+  {
+    "nombre": "1/4 kg de Helado + Osos Leche x4",
+    "categoria": "Rapa-Dúos",
+    "diff_pct": 3.12,
+    "precio_hoy": 16500.0
+  },
+  {
+    "nombre": "Pote FRANUÍ FREE+ 1/4 de helado",
+    "categoria": "Rapa-Dúos",
+    "diff_pct": 2.5,
+    "precio_hoy": 20500.0
+  },
+  {
+    "nombre": "Pote FRANUÍ AMARGO + 1/4 kg de helado",
+    "categoria": "Rapa-Dúos",
+    "diff_pct": 2.5,
+    "precio_hoy": 20500.0
+  },
+  {
+    "nombre": "Pote FRANUÍ LECHE + 1/4 kg de helado",
+    "categoria": "Rapa-Dúos",
+    "diff_pct": 2.5,
+    "precio_hoy": 20500.0
+  },
+  {
+    "nombre": "Pote FRANUÍ PINK + 1/4 kg de Helado",
+    "categoria": "Rapa-Dúos",
+    "diff_pct": 2.5,
+    "precio_hoy": 20500.0
+  },
+  {
+    "nombre": "PAILA NUICCIOLATO + 1/4 kg de Helado",
+    "categoria": "Rapa-Dúos",
+    "diff_pct": 2.44,
+    "precio_hoy": 21000.0
+  },
+  {
     "nombre": "Turrón de Avellanas bañado chocolate amargo",
     "categoria": "Navidad",
     "diff_pct": -5.88,
     "precio_hoy": 8000.0
   },
   {
-    "nombre": "Turrón de Pistacho, naranja y damascos",
+    "nombre": "Turrón de Nuez y Damascos",
     "categoria": "Navidad",
     "diff_pct": -6.67,
     "precio_hoy": 7000.0
   },
   {
-    "nombre": "Turrón de Nuez y Damascos",
+    "nombre": "Turrón de Pistacho, naranja y damascos",
     "categoria": "Navidad",
     "diff_pct": -6.67,
     "precio_hoy": 7000.0
@@ -100,11 +178,5 @@
     "categoria": "Gift Cards",
     "diff_pct": -81.25,
     "precio_hoy": 15000.0
-  },
-  {
-    "nombre": "Gift Card Online",
-    "categoria": "Gift Cards",
-    "diff_pct": -87.5,
-    "precio_hoy": 10000.0
   }
 ]
