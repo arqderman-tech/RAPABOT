@@ -2,8 +2,14 @@
   {
     "nombre": "Gift Card Online",
     "categoria": "Gift Cards",
-    "diff_pct": 87.5,
+    "diff_pct": 150.0,
     "precio_hoy": 150000.0
+  },
+  {
+    "nombre": "Gift Card Online",
+    "categoria": "Gift Cards",
+    "diff_pct": 66.67,
+    "precio_hoy": 100000.0
   },
   {
     "nombre": "Caja Galletitas De Navidad",
@@ -12,22 +18,16 @@
     "precio_hoy": 26000.0
   },
   {
-    "nombre": "Budin Navideño",
-    "categoria": "Navidad",
-    "diff_pct": 29.03,
-    "precio_hoy": 20000.0
-  },
-  {
     "nombre": "Gift Card Online",
     "categoria": "Gift Cards",
-    "diff_pct": 25.0,
-    "precio_hoy": 100000.0
-  },
-  {
-    "nombre": "Gift Card Online",
-    "categoria": "Gift Cards",
-    "diff_pct": 12.5,
+    "diff_pct": 50.0,
     "precio_hoy": 90000.0
+  },
+  {
+    "nombre": "Gift Card Online",
+    "categoria": "Gift Cards",
+    "diff_pct": 33.33,
+    "precio_hoy": 80000.0
   },
   {
     "nombre": "1 kg de Helado",
@@ -48,25 +48,25 @@
     "precio_hoy": 12000.0
   },
   {
-    "nombre": "Pote FRANUÍ FREE + 1/2 kg de Helado",
-    "categoria": "Rapa-Dúos",
-    "diff_pct": 3.57,
-    "precio_hoy": 29000.0
-  },
-  {
     "nombre": "Pote FRANUÍ PINK + 1/2 kg de Helado",
     "categoria": "Rapa-Dúos",
     "diff_pct": 3.57,
     "precio_hoy": 29000.0
   },
   {
-    "nombre": "Pote FRANUÍ AMARGO + 1/2 kg de helado",
+    "nombre": "Pote FRANUÍ FREE + 1/2 kg de Helado",
     "categoria": "Rapa-Dúos",
     "diff_pct": 3.57,
     "precio_hoy": 29000.0
   },
   {
     "nombre": "Pote FRANUÍ LECHE + 1/2 kg de Helado",
+    "categoria": "Rapa-Dúos",
+    "diff_pct": 3.57,
+    "precio_hoy": 29000.0
+  },
+  {
+    "nombre": "Pote FRANUÍ AMARGO + 1/2 kg de helado",
     "categoria": "Rapa-Dúos",
     "diff_pct": 3.57,
     "precio_hoy": 29000.0
@@ -90,13 +90,13 @@
     "precio_hoy": 20500.0
   },
   {
-    "nombre": "Pote FRANUÍ LECHE + 1/4 kg de helado",
+    "nombre": "Pote FRANUÍ PINK + 1/4 kg de Helado",
     "categoria": "Rapa-Dúos",
     "diff_pct": 2.5,
     "precio_hoy": 20500.0
   },
   {
-    "nombre": "Pote FRANUÍ PINK + 1/4 kg de Helado",
+    "nombre": "Pote FRANUÍ LECHE + 1/4 kg de helado",
     "categoria": "Rapa-Dúos",
     "diff_pct": 2.5,
     "precio_hoy": 20500.0
@@ -138,6 +138,12 @@
     "precio_hoy": 14000.0
   },
   {
+    "nombre": "Gift Card Online",
+    "categoria": "Gift Cards",
+    "diff_pct": -16.67,
+    "precio_hoy": 50000.0
+  },
+  {
     "nombre": "Panettone Pistachos 720 grs.",
     "categoria": "Navidad",
     "diff_pct": -19.54,
@@ -146,37 +152,31 @@
   {
     "nombre": "Gift Card Online",
     "categoria": "Gift Cards",
-    "diff_pct": -25.0,
-    "precio_hoy": 60000.0
-  },
-  {
-    "nombre": "Gift Card Online",
-    "categoria": "Gift Cards",
-    "diff_pct": -37.5,
-    "precio_hoy": 50000.0
-  },
-  {
-    "nombre": "Gift Card Online",
-    "categoria": "Gift Cards",
-    "diff_pct": -50.0,
+    "diff_pct": -33.33,
     "precio_hoy": 40000.0
   },
   {
     "nombre": "Gift Card Online",
     "categoria": "Gift Cards",
-    "diff_pct": -62.5,
+    "diff_pct": -50.0,
     "precio_hoy": 30000.0
   },
   {
     "nombre": "Gift Card Online",
     "categoria": "Gift Cards",
-    "diff_pct": -75.0,
+    "diff_pct": -66.67,
     "precio_hoy": 20000.0
   },
   {
     "nombre": "Gift Card Online",
     "categoria": "Gift Cards",
-    "diff_pct": -81.25,
+    "diff_pct": -75.0,
     "precio_hoy": 15000.0
+  },
+  {
+    "nombre": "Gift Card Online",
+    "categoria": "Gift Cards",
+    "diff_pct": -83.33,
+    "precio_hoy": 10000.0
   }
 ]
